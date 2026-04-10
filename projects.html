@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Hojiakbar</title>
+  <meta name="description" content="Portfolio projects by Hojiakbar — Full Stack Developer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/projects.css" />
+</head>
+
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+  <div class="noise"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>HJ<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link" data-i18n="nav_home">Home</a></li>
+        <li><a href="about.html" class="nav-link" data-i18n="nav_about">About</a></li>
+        <li><a href="skills.html" class="nav-link" data-i18n="nav_skills">Skills</a></li>
+        <li><a href="projects.html" class="nav-link active" data-i18n="nav_projects">Projects</a></li>
+        <li><a href="contact.html" class="nav-link" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="lang-switcher" id="langSwitcher">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="uz">UZ</button>
+          <button class="lang-btn" data-lang="ru">RU</button>
+          <button class="lang-btn" data-lang="de">DE</button>
+        </div>
+        <button class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="container">
+      <div class="page-hero-content">
+        <span class="section-tag" data-i18n="projects_tag">My Work</span>
+        <h1 data-i18n="projects_title">Featured Projects</h1>
+        <p class="page-hero-sub" data-i18n="projects_sub">A collection of real-world applications built with modern
+          technologies.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects-section">
+    <div class="container">
+      <!-- Filter Tabs -->
+      <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all" data-i18n="filter_all">All</button>
+        <button class="filter-btn" data-filter="web" data-i18n="filter_web">Web App</button>
+        <button class="filter-btn" data-filter="mobile" data-i18n="filter_mobile">Mobile</button>
+        <button class="filter-btn" data-filter="api" data-i18n="filter_api">API / Backend</button>
+        <button class="filter-btn" data-filter="oss" data-i18n="filter_oss">Open Source</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid" id="projectsGrid">
+
+        <!-- Project 1 -->
+        <div class="project-card featured" data-category="web" data-aos="fade-up">
+          <div class="project-visual" style="--accent:#7c3aed">
+            <div class="project-mockup">
+              <div class="mockup-bar"></div>
+              <div class="mockup-screen">
+                <div class="ms-header" style="background:#7c3aed22"></div>
+                <div class="ms-content">
+                  <div class="ms-line w80"></div>
+                  <div class="ms-line w60"></div>
+                  <div class="ms-cards">
+                    <div class="ms-card" style="background:#7c3aed33"></div>
+                    <div class="ms-card" style="background:#7c3aed22"></div>
+                    <div class="ms-card" style="background:#7c3aed11"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-badge featured-badge" data-i18n="featured">Featured</div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">React</span><span class="tag">Node.js</span><span class="tag">PostgreSQL</span><span
+                class="tag">AWS</span>
+            </div>
+            <h3 data-i18n="proj1_title">SaaS Analytics Dashboard</h3>
+            <p data-i18n="proj1_desc">Enterprise SaaS platform with real-time analytics, multi-tenant architecture,
+              role-based access, and interactive data visualizations. Serving 10k+ active users.</p>
+            <div class="project-links">
+              <a href="#" class="proj-link" id="proj1-live"><i class="fas fa-external-link-alt"></i> <span
+                  data-i18n="live_demo">Live Demo</span></a>
+              <a href="#" class="proj-link ghost" id="proj1-code"><i class="fab fa-github"></i> <span
+                  data-i18n="source_code">Code</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card" data-category="mobile" data-aos="fade-up">
+          <div class="project-visual" style="--accent:#06b6d4">
+            <div class="project-mockup mobile-mockup">
+              <div class="mobile-frame">
+                <div class="mobile-notch"></div>
+                <div class="mobile-screen">
+                  <div class="ms-header" style="background:#06b6d422"></div>
+                  <div class="ms-list">
+                    <div class="ms-item"></div>
+                    <div class="ms-item"></div>
+                    <div class="ms-item"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">React Native</span><span class="tag">Expo</span><span class="tag">Firebase</span>
+            </div>
+            <h3 data-i18n="proj2_title">Fitness Tracker App</h3>
+            <p data-i18n="proj2_desc">Cross-platform mobile app for tracking workouts, nutrition, and progress. Features
+              AI-powered workout recommendations and social challenges.</p>
+            <div class="project-links">
+              <a href="#" class="proj-link" id="proj2-live"><i class="fas fa-external-link-alt"></i> <span
+                  data-i18n="live_demo">Live Demo</span></a>
+              <a href="#" class="proj-link ghost" id="proj2-code"><i class="fab fa-github"></i> <span
+                  data-i18n="source_code">Code</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card" data-category="api" data-aos="fade-up">
+          <div class="project-visual" style="--accent:#10b981">
+            <div class="project-mockup terminal-mockup">
+              <div class="terminal-bar">
+                <span class="t-dot"></span><span class="t-dot"></span><span class="t-dot"></span>
+                <span class="t-title">api-server</span>
+              </div>
+              <div class="terminal-body">
+                <div class="t-line"><span class="t-green">GET</span> /api/v1/users → 200</div>
+                <div class="t-line"><span class="t-blue">POST</span> /api/v1/auth → 201</div>
+                <div class="t-line"><span class="t-yellow">PUT</span> /api/v1/data → 200</div>
+                <div class="t-line"><span class="t-green">GET</span> /api/v1/stats → 200</div>
+                <div class="t-line blink-line">▐</div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">FastAPI</span><span class="tag">Python</span><span class="tag">Redis</span><span
+                class="tag">Docker</span>
+            </div>
+            <h3 data-i18n="proj3_title">RESTful Microservices API</h3>
+            <p data-i18n="proj3_desc">High-performance microservices API gateway with JWT authentication, rate limiting,
+              caching with Redis and automated API documentation.</p>
+            <div class="project-links">
+              <a href="#" class="proj-link" id="proj3-docs"><i class="fas fa-book"></i> <span
+                  data-i18n="view_docs">Docs</span></a>
+              <a href="#" class="proj-link ghost" id="proj3-code"><i class="fab fa-github"></i> <span
+                  data-i18n="source_code">Code</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card featured" data-category="web oss" data-aos="fade-up">
+          <div class="project-visual" style="--accent:#f59e0b">
+            <div class="project-mockup">
+              <div class="mockup-bar"></div>
+              <div class="mockup-screen">
+                <div class="ms-header" style="background:#f59e0b22"></div>
+                <div class="ms-content">
+                  <div class="ms-chat">
+                    <div class="chat-bubble left"></div>
+                    <div class="chat-bubble right" style="background:#f59e0b33"></div>
+                    <div class="chat-bubble left"></div>
+                    <div class="chat-bubble right" style="background:#f59e0b33"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="project-badge oss-badge">Open Source</div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Next.js</span><span class="tag">Socket.io</span><span class="tag">MongoDB</span><span
+                class="tag">TypeScript</span>
+            </div>
+            <h3 data-i18n="proj4_title">Real-time Chat Platform</h3>
+            <p data-i18n="proj4_desc">Open-source real-time messaging platform with rooms, file sharing, reactions and
+              end-to-end encryption. 500+ GitHub stars.</p>
+            <div class="project-links">
+              <a href="#" class="proj-link" id="proj4-live"><i class="fas fa-external-link-alt"></i> <span
+                  data-i18n="live_demo">Live Demo</span></a>
+              <a href="#" class="proj-link ghost" id="proj4-code"><i class="fab fa-github"></i> <span
+                  data-i18n="source_code">Code</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project-card" data-category="web" data-aos="fade-up">
+          <div class="project-visual" style="--accent:#ec4899">
+            <div class="project-mockup">
+              <div class="mockup-bar"></div>
+              <div class="mockup-screen">
+                <div class="ms-header" style="background:#ec489922"></div>
+                <div class="ms-content">
+                  <div class="ms-gallery">
+                    <div class="ms-img" style="background:#ec489933"></div>
+                    <div class="ms-img" style="background:#ec489944"></div>
+                    <div class="ms-img" style="background:#ec489922"></div>
+                    <div class="ms-img" style="background:#ec489911"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Vue.js</span><span class="tag">Django</span><span class="tag">Stripe</span><span
+                class="tag">S3</span>
+            </div>
+            <h3 data-i18n="proj5_title">E-Commerce Platform</h3>
+            <p data-i18n="proj5_desc">Full-featured online store with product management, Stripe payments, inventory
+              tracking, admin dashboard and automated email notifications.</p>
+            <div class="project-links">
+              <a href="#" class="proj-link" id="proj5-live"><i class="fas fa-external-link-alt"></i> <span
+                  data-i18n="live_demo">Live Demo</span></a>
+              <a href="#" class="proj-link ghost" id="proj5-code"><i class="fab fa-github"></i> <span
+                  data-i18n="source_code">Code</span></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="project-card" data-category="oss" data-aos="fade-up">
+          <div class="project-visual" style="--accent:#14b8a6">
+            <div class="project-mockup terminal-mockup">
+              <div class="terminal-bar">
+                <span class="t-dot"></span><span class="t-dot"></span><span class="t-dot"></span>
+                <span class="t-title">~/dev-cli</span>
+              </div>
+              <div class="terminal-body">
+                <div class="t-line"><span class="t-green">✓</span> Scaffold created</div>
+                <div class="t-line"><span class="t-blue">→</span> Installing deps...</div>
+                <div class="t-line"><span class="t-green">✓</span> Ready in 1.2s</div>
+                <div class="t-line blink-line">▐</div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-tags">
+              <span class="tag">Node.js</span><span class="tag">CLI</span><span class="tag">TypeScript</span><span
+                class="tag">NPM</span>
+            </div>
+            <h3 data-i18n="proj6_title">Dev CLI Toolkit</h3>
+            <p data-i18n="proj6_desc">Open-source CLI tool for scaffolding full-stack projects with best practices baked
+              in. 1k+ weekly NPM downloads.</p>
+            <div class="project-links">
+              <a href="#" class="proj-link" id="proj6-npm"><i class="fab fa-npm"></i> <span
+                  data-i18n="view_npm">NPM</span></a>
+              <a href="#" class="proj-link ghost" id="proj6-code"><i class="fab fa-github"></i> <span
+                  data-i18n="source_code">Code</span></a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GitHub CTA -->
+  <section class="github-cta">
+    <div class="container">
+      <div class="github-cta-inner">
+        <i class="fab fa-github github-icon"></i>
+        <div>
+          <h2 data-i18n="github_cta_title">See more on GitHub</h2>
+          <p data-i18n="github_cta_sub">I regularly contribute to open-source and push new projects.</p>
+        </div>
+        <a href="#" class="btn btn-primary" id="github-profile-link">
+          <i class="fab fa-github"></i>
+          <span data-i18n="github_btn">@ubaydullaevhojiakbar1-svg</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="index.html" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>HJ<span class="logo-bracket">/&gt;</span>
+        </a>
+        <div class="footer-social">
+          <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="footer_copy">© 2024 Hojiakbar. Crafted with passion.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/projects.js"></script>
+</body>
+
+</html>

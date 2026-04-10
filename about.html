@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Hojiakbar</title>
+  <meta name="description" content="Learn more about Hojiakbar — Full Stack Developer from Uzbekistan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/about.css" />
+</head>
+
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+  <div class="noise"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>HJ<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link" data-i18n="nav_home">Home</a></li>
+        <li><a href="about.html" class="nav-link active" data-i18n="nav_about">About</a></li>
+        <li><a href="skills.html" class="nav-link" data-i18n="nav_skills">Skills</a></li>
+        <li><a href="projects.html" class="nav-link" data-i18n="nav_projects">Projects</a></li>
+        <li><a href="contact.html" class="nav-link" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="lang-switcher" id="langSwitcher">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="uz">UZ</button>
+          <button class="lang-btn" data-lang="ru">RU</button>
+          <button class="lang-btn" data-lang="de">DE</button>
+        </div>
+        <button class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="container">
+      <div class="page-hero-content">
+        <span class="section-tag" data-i18n="about_tag">About Me</span>
+        <h1 data-i18n="about_title">The Developer Behind the Code</h1>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Main -->
+  <section class="about-main">
+    <div class="container">
+      <div class="about-grid">
+        <!-- Avatar / visual -->
+        <div class="about-visual" data-aos="fade-right">
+          <div class="avatar-frame">
+            <div class="avatar-inner">
+              <div class="avatar-initials">HJ</div>
+              <div class="avatar-ring ring-1"></div>
+              <div class="avatar-ring ring-2"></div>
+              <div class="avatar-ring ring-3"></div>
+            </div>
+            <div class="avatar-badge">
+              <i class="fas fa-code"></i>
+              <span data-i18n="avatar_badge">Full Stack Dev</span>
+            </div>
+          </div>
+          <div class="info-cards">
+            <div class="info-card">
+              <i class="fas fa-map-marker-alt"></i>
+              <span>Tashkent, Uzbekistan</span>
+            </div>
+            <div class="info-card">
+              <i class="fas fa-envelope"></i>
+              <span>ubaydullaevhojiakbar1@gmail.com</span>
+            </div>
+            <div class="info-card">
+              <i class="fas fa-language"></i>
+              <span>UZ · RU · EN · DE</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="about-content" data-aos="fade-left">
+          <h2 data-i18n="about_h2">Passionate Developer &amp; Creative Problem Solver</h2>
+          <p data-i18n="about_p1">
+            Hi! I'm Hojiakbar, a Full Stack Developer from Tashkent, Uzbekistan with over 3 years of experience building
+            modern web applications. I specialize in turning complex problems into elegant, user-friendly solutions.
+          </p>
+          <p data-i18n="about_p2">
+            My journey in tech started with curiosity about how websites work, and it grew into a passion for crafting
+            exceptional digital products. I love working across the entire stack — from designing beautiful UIs to
+            architecting robust backends.
+          </p>
+          <p data-i18n="about_p3">
+            When I'm not coding, I'm contributing to open-source projects, learning new technologies, or experimenting
+            with UI/UX design. I speak Uzbek, Russian, English, and German, which helps me collaborate with teams and
+            clients worldwide.
+          </p>
+          <div class="about-actions">
+            <a href="assets/cv-hojiakbar.pdf" class="btn btn-primary" download>
+              <i class="fas fa-download"></i>
+              <span data-i18n="about_cv">Download CV</span>
+            </a>
+            <a href="skills.html" class="btn btn-ghost">
+              <span data-i18n="about_skills_btn">View Skills</span>
+              <i class="fas fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Timeline -->
+  <section class="timeline-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="exp_tag">Experience</span>
+        <h2 data-i18n="exp_title">My Journey</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item" data-aos="fade-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-date">2023 — Present</span>
+              <span class="timeline-badge current" data-i18n="current">Current</span>
+            </div>
+            <h3 data-i18n="job1_title">Senior Full Stack Developer</h3>
+            <span class="timeline-company">TechCorp Solutions</span>
+            <p data-i18n="job1_desc">Lead development of enterprise-level SaaS platform serving 10k+ users. Architected
+              microservices with Node.js, managed React frontend, deployed on AWS.</p>
+            <div class="timeline-tags">
+              <span>React</span><span>Node.js</span><span>AWS</span><span>PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-date">2022 — 2023</span>
+            </div>
+            <h3 data-i18n="job2_title">Full Stack Developer</h3>
+            <span class="timeline-company">Digital Agency UZ</span>
+            <p data-i18n="job2_desc">Built 15+ client websites and web applications. Worked with Django REST Framework,
+              Vue.js, Docker and CI/CD pipelines on GitLab.</p>
+            <div class="timeline-tags">
+              <span>Django</span><span>Vue.js</span><span>Docker</span><span>PostgreSQL</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item" data-aos="fade-up">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-date">2021 — 2022</span>
+            </div>
+            <h3 data-i18n="job3_title">Junior Frontend Developer</h3>
+            <span class="timeline-company">StartUp Hub</span>
+            <p data-i18n="job3_desc">Developed responsive UI components, converted Figma designs to pixel-perfect
+              HTML/CSS, and optimized web performance.</p>
+            <div class="timeline-tags">
+              <span>HTML/CSS</span><span>JavaScript</span><span>React</span><span>Figma</span>
+            </div>
+          </div>
+        </div>
+        <div class="timeline-item education" data-aos="fade-up">
+          <div class="timeline-dot edu-dot"></div>
+          <div class="timeline-card">
+            <div class="timeline-meta">
+              <span class="timeline-date">2017 — 2021</span>
+              <span class="timeline-badge edu-badge" data-i18n="education">Education</span>
+            </div>
+            <h3 data-i18n="edu_title">B.Sc. Computer Science</h3>
+            <span class="timeline-company">Tashkent University of IT</span>
+            <p data-i18n="edu_desc">Graduated with honors in Computer Science. Focus on software engineering,
+              algorithms, and distributed systems.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Values -->
+  <section class="values-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="values_tag">Philosophy</span>
+        <h2 data-i18n="values_title">What Drives Me</h2>
+      </div>
+      <div class="values-grid">
+        <div class="value-card" data-aos="fade-up">
+          <div class="value-icon"><i class="fas fa-feather-alt"></i></div>
+          <h3 data-i18n="val1_title">Clean Code</h3>
+          <p data-i18n="val1_desc">I write code as if the next developer is a senior with a grudge — readable,
+            maintainable, and well-documented.</p>
+        </div>
+        <div class="value-card" data-aos="fade-up" style="--delay:100ms">
+          <div class="value-icon"><i class="fas fa-bolt"></i></div>
+          <h3 data-i18n="val2_title">Performance First</h3>
+          <p data-i18n="val2_desc">Speed is a feature. Every millisecond matters, and I obsess over making things fast
+            and efficient.</p>
+        </div>
+        <div class="value-card" data-aos="fade-up" style="--delay:200ms">
+          <div class="value-icon"><i class="fas fa-users"></i></div>
+          <h3 data-i18n="val3_title">User Centered</h3>
+          <p data-i18n="val3_desc">Technology exists to serve people. I always keep the end user's experience at the
+            center of every decision.</p>
+        </div>
+        <div class="value-card" data-aos="fade-up" style="--delay:300ms">
+          <div class="value-icon"><i class="fas fa-infinity"></i></div>
+          <h3 data-i18n="val4_title">Always Learning</h3>
+          <p data-i18n="val4_desc">The tech world evolves daily. Staying curious and continuously learning is not
+            optional — it's essential.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="index.html" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>HJ<span class="logo-bracket">/&gt;</span>
+        </a>
+        <div class="footer-social">
+          <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="footer_copy">© 2024 Hojiakbar. Crafted with passion.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

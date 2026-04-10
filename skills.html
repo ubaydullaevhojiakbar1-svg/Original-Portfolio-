@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skills — Hojiakbar</title>
+  <meta name="description" content="Technical skills and expertise of Hojiakbar — Full Stack Developer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/skills.css" />
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+  <div class="noise"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>HJ<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link" data-i18n="nav_home">Home</a></li>
+        <li><a href="about.html" class="nav-link" data-i18n="nav_about">About</a></li>
+        <li><a href="skills.html" class="nav-link active" data-i18n="nav_skills">Skills</a></li>
+        <li><a href="projects.html" class="nav-link" data-i18n="nav_projects">Projects</a></li>
+        <li><a href="contact.html" class="nav-link" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="lang-switcher" id="langSwitcher">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="uz">UZ</button>
+          <button class="lang-btn" data-lang="ru">RU</button>
+          <button class="lang-btn" data-lang="de">DE</button>
+        </div>
+        <button class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="container">
+      <div class="page-hero-content">
+        <span class="section-tag" data-i18n="skills_tag">Technical Skills</span>
+        <h1 data-i18n="skills_title">My Tech Stack</h1>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Categories -->
+  <section class="skills-section">
+    <div class="container">
+      <!-- Filter Tabs -->
+      <div class="skills-filter">
+        <button class="filter-btn active" data-filter="all" data-i18n="filter_all">All</button>
+        <button class="filter-btn" data-filter="frontend" data-i18n="filter_frontend">Frontend</button>
+        <button class="filter-btn" data-filter="backend" data-i18n="filter_backend">Backend</button>
+        <button class="filter-btn" data-filter="devops" data-i18n="filter_devops">DevOps</button>
+        <button class="filter-btn" data-filter="tools" data-i18n="filter_tools">Tools</button>
+      </div>
+
+      <!-- Skills Grid -->
+      <div class="skills-grid" id="skillsGrid">
+        <!-- Frontend -->
+        <div class="skill-card" data-category="frontend" data-aos="fade-up">
+          <div class="skill-icon react"><i class="fab fa-react"></i></div>
+          <div class="skill-info">
+            <div class="skill-name-row">
+              <span class="skill-name">React / Next.js</span>
+              <span class="skill-pct">92%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:92%"></div></div>
+            <span class="skill-level" data-i18n="expert">Expert</span>
+          </div>
+        </div>
+        <div class="skill-card" data-category="frontend" data-aos="fade-up">
+          <div class="skill-icon vue"><i class="fab fa-vuejs"></i></div>
+          <div class="skill-info">
+            <div class="skill-name-row">
+              <span class="skill-name">Vue.js / Nuxt</span>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+            <span class="skill-level" data-i18n="advanced">Advanced</span>
+          </div>
+        </div>
+        <div class="skill-card" data-category="frontend" data-aos="fade-up">
+          <div class="skill-icon ts"><span>TS</span></div>
+          <div class="skill-info">
+            <div class="skill-name-row">
+              <span class="skill-name">TypeScript</span>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div>
+            <span class="skill-level" data-i18n="expert">Expert</span>
+          </div>
+        </div>
+        <div class="skill-card" data-category="frontend" data-aos="fade-up">
+          <div class="skill-icon css"><i class="fab fa-css3-alt"></i></div>
+          <div class="skill-info">
+            <div class="skill-name-row">
+              <span class="skill-name">CSS / Tailwind / SASS</span>
+              <span class="skill-pct">95%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:95%"></div></div>
+            <span class="skill-level" data-i18n="expert">Expert</span>
+          </div>
+        </div>
+        <!-- Backend -->
+        <div class="skill-card" data-category="backend" data-aos="fade-up">
+          <div class="skill-icon node"><i class="fab fa-node-js"></i></div>
+          <div class="skill-info">
+            <div class="skill-name-row">
+              <span class="skill-name">Node.js / Express</span>
+              <span class="skill-pct">90%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div>
+            <span class="skill-level" data-i18n="expert">Expert</span>
+          </div>
+        </div>
+        <div class="skill-card" data-category="backend" data-aos="fade-up">
+          <div class="skill-icon python"><i class="fab fa-python"></i></div>
+          <div class="skill-info">
+            <div class="skill-name-row">
+              <span class="skill-name">Python / Django / FastAPI</span>
+              <span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div>
+            <span class="skill-level" data-i18n="advanced">Advanced</span>
+          </div>
+        </div>
+        <div class="skill-card" data-category="backend" data-aos="fade-up">
+          <div class="skill-icon db"><i class="fas fa-database"></i></div>
+          <div class="skill-info">
+            <div class="skill-name-row">
+              <span class="skill-name">PostgreSQL / MongoDB</span>
+              <span class="skill-pct">87%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:87%"></div></div>
+            <span class="skill-level" data-i18n="advanced">Advanced</span>
+          </div>
+        </div>
+        <div class="skill-card" data-category="backend" data-aos="fade-up">
+          <div class="skill-icon redis"><i class="fas fa-bolt"></i></div>
+          <div class="skill-info">
+            <div class="skill-name-row">
+              <span class="skill-name">Redis / GraphQL</span>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+            <span class="skill-level" data-i18n="advanced">Advanced</span>
+          </div>
+        </div>
+        <!-- DevOps -->
+        <div class="skill-card" data-category="devops" data-aos="fade-up">
+          <div class="skill-icon docker"><i class="fab fa-docker"></i></div>
+          <div class="skill-info">
+            <div class="skill-name-row">
+              <span class="skill-name">Docker / Kubernetes</span>
+              <span class="skill-pct">82%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:82%"></div></div>
+            <span class="skill-level" data-i18n="advanced">Advanced</span>
+          </div>
+        </div>
+        <div class="skill-card" data-category="devops" data-aos="fade-up">
+          <div class="skill-icon aws"><i class="fab fa-aws"></i></div>
+          <div class="skill-info">
+            <div class="skill-name-row">
+              <span class="skill-name">AWS / GCP</span>
+              <span class="skill-pct">78%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:78%"></div></div>
+            <span class="skill-level" data-i18n="intermediate">Intermediate</span>
+          </div>
+        </div>
+        <div class="skill-card" data-category="devops" data-aos="fade-up">
+          <div class="skill-icon cicd"><i class="fas fa-code-branch"></i></div>
+          <div class="skill-info">
+            <div class="skill-name-row">
+              <span class="skill-name">CI/CD / GitHub Actions</span>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:85%"></div></div>
+            <span class="skill-level" data-i18n="advanced">Advanced</span>
+          </div>
+        </div>
+        <!-- Tools -->
+        <div class="skill-card" data-category="tools" data-aos="fade-up">
+          <div class="skill-icon git"><i class="fab fa-git-alt"></i></div>
+          <div class="skill-info">
+            <div class="skill-name-row">
+              <span class="skill-name">Git / GitHub / GitLab</span>
+              <span class="skill-pct">95%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:95%"></div></div>
+            <span class="skill-level" data-i18n="expert">Expert</span>
+          </div>
+        </div>
+        <div class="skill-card" data-category="tools" data-aos="fade-up">
+          <div class="skill-icon figma"><i class="fab fa-figma"></i></div>
+          <div class="skill-info">
+            <div class="skill-name-row">
+              <span class="skill-name">Figma / UI Design</span>
+              <span class="skill-pct">75%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+            <span class="skill-level" data-i18n="intermediate">Intermediate</span>
+          </div>
+        </div>
+        <div class="skill-card" data-category="tools" data-aos="fade-up">
+          <div class="skill-icon linux"><i class="fab fa-linux"></i></div>
+          <div class="skill-info">
+            <div class="skill-name-row">
+              <span class="skill-name">Linux / Bash</span>
+              <span class="skill-pct">83%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" style="--w:83%"></div></div>
+            <span class="skill-level" data-i18n="advanced">Advanced</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tech Cloud -->
+      <div class="tech-cloud-section">
+        <div class="section-header">
+          <span class="section-tag" data-i18n="tech_tag">Technology Cloud</span>
+        </div>
+        <div class="tech-cloud">
+          <span class="cloud-tag size-lg">React</span>
+          <span class="cloud-tag size-md">Node.js</span>
+          <span class="cloud-tag size-xl">TypeScript</span>
+          <span class="cloud-tag size-sm">GraphQL</span>
+          <span class="cloud-tag size-md">Python</span>
+          <span class="cloud-tag size-lg">Docker</span>
+          <span class="cloud-tag size-sm">Redis</span>
+          <span class="cloud-tag size-md">PostgreSQL</span>
+          <span class="cloud-tag size-lg">Next.js</span>
+          <span class="cloud-tag size-sm">MongoDB</span>
+          <span class="cloud-tag size-md">AWS</span>
+          <span class="cloud-tag size-xl">JavaScript</span>
+          <span class="cloud-tag size-sm">Vue.js</span>
+          <span class="cloud-tag size-md">Django</span>
+          <span class="cloud-tag size-sm">Kubernetes</span>
+          <span class="cloud-tag size-lg">Git</span>
+          <span class="cloud-tag size-sm">Figma</span>
+          <span class="cloud-tag size-md">FastAPI</span>
+          <span class="cloud-tag size-sm">Linux</span>
+          <span class="cloud-tag size-md">Tailwind</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="index.html" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>HJ<span class="logo-bracket">/&gt;</span>
+        </a>
+        <div class="footer-social">
+          <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="footer_copy">© 2024 Hojiakbar. Crafted with passion.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/skills.js"></script>
+</body>
+</html>

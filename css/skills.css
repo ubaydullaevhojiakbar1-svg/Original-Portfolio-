@@ -1,0 +1,151 @@
+/* ============================================================
+   SKILLS.CSS — Skills Page Styles
+   ============================================================ */
+
+.skills-section { position: relative; }
+
+/* ---------- Skills Grid ------------------------------------ */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+  margin-bottom: 5rem;
+}
+
+.skill-card {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  background: var(--clr-surface);
+  border: 1px solid var(--clr-border2);
+  border-radius: var(--r-lg);
+  padding: 1.5rem 1.75rem;
+  transition: all var(--tr-normal);
+  opacity: 1;
+  transform: translateY(0);
+}
+.skill-card.hidden { display: none; }
+.skill-card:hover {
+  border-color: var(--clr-border);
+  transform: translateX(5px);
+  box-shadow: -4px 0 20px rgba(139,92,246,0.15);
+}
+
+/* Skill Icon */
+.skill-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--r-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  flex-shrink: 0;
+  border: 1px solid rgba(255,255,255,0.06);
+  font-weight: 800;
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  transition: transform var(--tr-normal);
+}
+.skill-card:hover .skill-icon { transform: scale(1.1) rotate(5deg); }
+
+/* Color themes per tech */
+.react  { background: rgba( 97,218,251,0.1); color: #61dafb; border-color: rgba( 97,218,251,0.2); }
+.vue    { background: rgba( 65,184,131,0.1); color: #41b883; border-color: rgba( 65,184,131,0.2); }
+.ts     { background: rgba( 49,120,198,0.1); color: #3178c6; border-color: rgba( 49,120,198,0.2); font-size:1rem; }
+.css    { background: rgba( 38,117,255,0.1); color: #2965f1; border-color: rgba( 38,117,255,0.2); }
+.node   { background: rgba( 68,135, 52,0.1); color: #68a063; border-color: rgba( 68,135, 52,0.2); }
+.python { background: rgba( 55,118,171,0.1); color: #ffd43b; border-color: rgba( 55,118,171,0.2); }
+.db     { background: rgba(  0,101,163,0.1); color: #00b4d8; border-color: rgba(  0,101,163,0.2); }
+.redis  { background: rgba(220, 50, 47,0.1); color: #dc322f; border-color: rgba(220, 50, 47,0.2); }
+.docker { background: rgba( 35,143,200,0.1); color: #2396ed; border-color: rgba( 35,143,200,0.2); }
+.aws    { background: rgba(255,153,  0,0.1); color: #ff9900; border-color: rgba(255,153,  0,0.2); }
+.cicd   { background: rgba(139, 92,246,0.1); color: var(--clr-primary); border-color: rgba(139, 92,246,0.2); }
+.git    { background: rgba(240, 80, 51,0.1); color: #f05033; border-color: rgba(240, 80, 51,0.2); }
+.figma  { background: rgba(  0,200, 83,0.1); color: #1abcfe; border-color: rgba(  0,200, 83,0.2); }
+.linux  { background: rgba(252,200,  0,0.1); color: #fcc800; border-color: rgba(252,200,  0,0.2); }
+
+/* Skill Info */
+.skill-info { flex: 1; }
+.skill-name-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.6rem;
+}
+.skill-name { font-size: 0.95rem; font-weight: 600; color: var(--clr-text); }
+.skill-pct { font-size: 0.82rem; font-weight: 700; font-family: var(--font-mono); color: var(--clr-primary); }
+
+/* Skill Bar */
+.skill-bar {
+  height: 5px;
+  background: rgba(255,255,255,0.06);
+  border-radius: var(--r-full);
+  overflow: hidden;
+  margin-bottom: 0.5rem;
+}
+.skill-fill {
+  height: 100%;
+  border-radius: var(--r-full);
+  background: var(--grad-primary);
+  width: 0;
+  transition: width 1.2s cubic-bezier(0.16,1,0.3,1);
+  position: relative;
+  overflow: hidden;
+}
+.skill-fill::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.25), transparent);
+  animation: shimmer 2.5s ease-in-out infinite;
+}
+@keyframes shimmer {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+.skill-level {
+  font-size: 0.74rem;
+  font-family: var(--font-mono);
+  color: var(--clr-text3);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+/* ---------- Tech Cloud ------------------------------------- */
+.tech-cloud-section { text-align: center; }
+.tech-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+  align-items: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.cloud-tag {
+  padding: 0.5rem 1.2rem;
+  background: var(--clr-surface);
+  border: 1px solid var(--clr-border2);
+  border-radius: var(--r-full);
+  font-family: var(--font-mono);
+  font-weight: 600;
+  color: var(--clr-text2);
+  cursor: default;
+  transition: all var(--tr-normal);
+}
+.cloud-tag:hover {
+  background: rgba(139,92,246,0.12);
+  border-color: var(--clr-primary);
+  color: var(--clr-primary);
+  transform: scale(1.06);
+}
+.size-sm { font-size: 0.78rem; }
+.size-md { font-size: 0.9rem; }
+.size-lg { font-size: 1rem; }
+.size-xl { font-size: 1.15rem; }
+
+/* ---------- Responsive ------------------------------------- */
+@media (max-width: 768px) {
+  .skills-grid { grid-template-columns: 1fr; }
+}

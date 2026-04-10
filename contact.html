@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — Hojiakbar</title>
+  <meta name="description" content="Get in touch with Hojiakbar — Full Stack Developer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/global.css" />
+  <link rel="stylesheet" href="css/contact.css" />
+</head>
+
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+  <div class="noise"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-bracket">&lt;</span>HJ<span class="logo-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="nav-link" data-i18n="nav_home">Home</a></li>
+        <li><a href="about.html" class="nav-link" data-i18n="nav_about">About</a></li>
+        <li><a href="skills.html" class="nav-link" data-i18n="nav_skills">Skills</a></li>
+        <li><a href="projects.html" class="nav-link" data-i18n="nav_projects">Projects</a></li>
+        <li><a href="contact.html" class="nav-link active" data-i18n="nav_contact">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="lang-switcher" id="langSwitcher">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="uz">UZ</button>
+          <button class="lang-btn" data-lang="ru">RU</button>
+          <button class="lang-btn" data-lang="de">DE</button>
+        </div>
+        <button class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <section class="page-hero">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+    <div class="container">
+      <div class="page-hero-content">
+        <span class="section-tag" data-i18n="contact_tag">Get in Touch</span>
+        <h1 data-i18n="contact_title">Let's Work Together</h1>
+        <p class="page-hero-sub" data-i18n="contact_sub">Have a project in mind? I'd love to hear about it. Let's create
+          something great.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- Left: Info -->
+        <div class="contact-info" data-aos="fade-right">
+          <h2 data-i18n="contact_info_title">Say Hello</h2>
+          <p data-i18n="contact_info_desc">Whether you have a project, a question, or just want to connect — my inbox is
+            always open. I'll get back to you within 24 hours.</p>
+
+          <div class="contact-methods">
+            <div class="contact-method">
+              <div class="method-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <div class="method-info">
+                <span class="method-label" data-i18n="email_label">Email</span>
+                <a href="mailto:ubaydullaevhojiakbar1@gmail.com"
+                  class="method-value">ubaydullaevhojiakbar1@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-method">
+              <div class="method-icon">
+                <i class="fab fa-telegram"></i>
+              </div>
+              <div class="method-info">
+                <span class="method-label">Telegram</span>
+                <a href="https://t.me/Ubaydullaev_01" class="method-value">@Ubaydullaev_01</a>
+              </div>
+            </div>
+            <div class="contact-method">
+              <div class="method-icon">
+                <i class="fab fa-linkedin"></i>
+              </div>
+              <div class="method-info">
+                <span class="method-label">LinkedIn</span>
+                <a href="#" class="method-value">not available</a>
+              </div>
+            </div>
+            <div class="contact-method">
+              <div class="method-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <div class="method-info">
+                <span class="method-label" data-i18n="location_label">Location</span>
+                <span class="method-value">Tashkent, Uzbekistan</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Availability -->
+          <div class="availability-card">
+            <div class="avail-dot"></div>
+            <div>
+              <p class="avail-title" data-i18n="avail_title">Currently Available</p>
+              <p class="avail-sub" data-i18n="avail_sub">Open to freelance, full-time & contract opportunities</p>
+            </div>
+          </div>
+
+          <!-- Social -->
+          <div class="social-row">
+            <a href="#" class="social-link" id="contact-github"><i class="fab fa-github"></i></a>
+            <a href="#" class="social-link" id="contact-linkedin"><i class="fab fa-linkedin"></i></a>
+            <a href="#" class="social-link" id="contact-twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link" id="contact-telegram"><i class="fab fa-telegram"></i></a>
+          </div>
+        </div>
+
+        <!-- Right: Form -->
+        <div class="contact-form-wrap" data-aos="fade-left">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name" data-i18n="form_name">Your Name</label>
+                <div class="input-wrap">
+                  <i class="fas fa-user"></i>
+                  <input type="text" id="name" name="name" placeholder="John Doe" required autocomplete="name" />
+                </div>
+                <span class="form-error" id="nameError"></span>
+              </div>
+              <div class="form-group">
+                <label for="email" data-i18n="form_email">Email Address</label>
+                <div class="input-wrap">
+                  <i class="fas fa-envelope"></i>
+                  <input type="email" id="email" name="email" placeholder="john@example.com" required
+                    autocomplete="email" />
+                </div>
+                <span class="form-error" id="emailError"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject" data-i18n="form_subject">Subject</label>
+              <div class="input-wrap">
+                <i class="fas fa-tag"></i>
+                <input type="text" id="subject" name="subject" placeholder="Project Inquiry" required />
+              </div>
+              <span class="form-error" id="subjectError"></span>
+            </div>
+            <div class="form-group">
+              <label for="budget" data-i18n="form_budget">Budget Range</label>
+              <div class="select-wrap">
+                <i class="fas fa-dollar-sign"></i>
+                <select id="budget" name="budget">
+                  <option value="" data-i18n="budget_select">Select budget...</option>
+                  <option value="<1k" data-i18n="budget_1">Under $1,000</option>
+                  <option value="1k-5k" data-i18n="budget_2">$1,000 – $5,000</option>
+                  <option value="5k-15k" data-i18n="budget_3">$5,000 – $15,000</option>
+                  <option value="15k+" data-i18n="budget_4">$15,000+</option>
+                </select>
+                <i class="fas fa-chevron-down select-arrow"></i>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message" data-i18n="form_message">Message</label>
+              <div class="textarea-wrap">
+                <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..."
+                  required></textarea>
+                <span class="char-count" id="charCount">0/500</span>
+              </div>
+              <span class="form-error" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn btn-primary submit-btn" id="submitBtn">
+              <span class="btn-text" data-i18n="form_submit">Send Message</span>
+              <i class="fas fa-paper-plane btn-icon"></i>
+              <div class="btn-loader" id="btnLoader"></div>
+            </button>
+          </form>
+
+          <!-- Success Message -->
+          <div class="form-success" id="formSuccess">
+            <div class="success-icon"><i class="fas fa-check"></i></div>
+            <h3 data-i18n="success_title">Message Sent!</h3>
+            <p data-i18n="success_desc">Thanks for reaching out. I'll get back to you within 24 hours.</p>
+            <button class="btn btn-ghost" id="resetForm" data-i18n="send_another">Send Another</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map / Location visual -->
+  <section class="location-section">
+    <div class="container">
+      <div class="location-card">
+        <div class="location-map">
+          <div class="map-bg"></div>
+          <div class="map-pin">
+            <i class="fas fa-map-marker-alt"></i>
+          </div>
+          <div class="map-label">Tashkent, Uzbekistan 🇺🇿</div>
+        </div>
+        <div class="location-info">
+          <h3 data-i18n="timezone_title">Timezone & Availability</h3>
+          <div class="tz-row">
+            <i class="fas fa-clock"></i>
+            <span>UTC+5 (Tashkent Time)</span>
+          </div>
+          <div class="tz-row">
+            <i class="fas fa-calendar-check"></i>
+            <span data-i18n="work_hours">Mon – Fri, 9:00 AM – 7:00 PM</span>
+          </div>
+          <div class="tz-row">
+            <i class="fas fa-reply"></i>
+            <span data-i18n="response_time">Response within 24h</span>
+          </div>
+          <div class="tz-row">
+            <i class="fas fa-language"></i>
+            <span data-i18n="speaks">Speaks: UZ · RU · EN · DE</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="index.html" class="nav-logo">
+          <span class="logo-bracket">&lt;</span>HJ<span class="logo-bracket">/&gt;</span>
+        </a>
+        <div class="footer-social">
+          <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p data-i18n="footer_copy">© 2024 Hojiakbar. Crafted with passion.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+
+</html>
